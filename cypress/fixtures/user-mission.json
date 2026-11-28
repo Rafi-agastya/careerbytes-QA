@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "email": "mahasiswa@upnvj.ac.id",
+    "password": "PasswordKuat123!"
+  },
+  "missionData": {
+    "validAnswer": "Ini adalah jawaban tugas harian yang sudah memenuhi syarat minimal karakter.",
+    "invalidShortAnswer": "Pendek"
+  }
+}
